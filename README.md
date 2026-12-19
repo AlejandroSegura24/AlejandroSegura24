@@ -62,13 +62,10 @@ Me gusta aprender paso a paso, construir proyectos prácticos y compartir conoci
 
 <!--RECENT_ACTIVITY:start-->
 1. ⭐ Starred [Trixarian/NetherSX2-patch](https://github.com/Trixarian/NetherSX2-patch)<br>
-2. ⭐ Starred [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)<br>
-3. ⭐ Starred [penpot/penpot](https://github.com/penpot/penpot)<br>
-4. ⭐ Starred [KnifeLemon/Filee](https://github.com/KnifeLemon/Filee)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Saturday, December 19th, 2026, 4:08:48 AM
+Last Updated: Saturday, December 19th, 2026, 4:36:59 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 ## 🌐 Conéctate conmigo
